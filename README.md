@@ -19,6 +19,11 @@ Estudo QA de forma prática, em paralelo à faculdade de ADS. Este documento re�
 
 ### 1.1 App de saúde: registro diário não é enviado (bug real)
 
+**Jira.** QA-4 - Projeto QA - Eduardo
+**Prioridade.** Alta
+
+**Reteste.** Testei de novo no mesmo dia e o erro continuou. Preciso sair e fazer login de novo para conseguir enviar.
+
 **Título:** App não confirma nem envia o registro diário ao clicar em “Registrar”
 
 **Ambiente:** Motorola Moto G24, Android 14, app versão 2.5.0, Wi-Fi
